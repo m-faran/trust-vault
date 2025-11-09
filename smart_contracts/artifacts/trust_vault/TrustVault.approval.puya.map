@@ -1,0 +1,4754 @@
+{
+  "version": 3,
+  "sources": [
+    "../../trust_vault/contract.py"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAQA;;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;AAAA;;;;;;;;;;;AAkCK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAgBU;AAAsB;;AAAtB;AAAP;AACO;AAAsB;;AAAtB;AAAP;AAEc;;AAGP;AAAA;;AAAA;AAAP;AAG0B;AAAnB;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAP;AAIA;;AAAA;AAAA;;AAAA;AACA;;AAAA;AAAA;;AAAA;AACmC;;AAAnC;;AAAA;AAAA;;AAAA;AAGiC;AAAjC;AAAA;AAGA;;AAAA;AAAA;AAAmC;AAAnC;AAAA;AAGwB;AAAA;;AAAA;AAChC;;;AACsC;AAAgB;AAAhB;AAA1B;;AAAA;AAAA;AA1CP;AAAA;AA4CO;;AAA0B;AAA1B;;;;AAEP;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAeiB;;AAGQ;AAAf;;AAAA;AAAA;AAAA;;AAAP;AAGO;;AAAA;;AAAA;;AAAA;AAAP;AACO;;AAAA;;AAAoB;;AAApB;AAAP;AACO;AAAA;;AAAP;AAAA;AAGkB;;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AACiB;;AAAA;AAAnC;AAAA;AA3BH;AAAA;AA6BA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AASiB;;AAGQ;AAAf;;AAAA;AAAA;AAAA;;AAAP;AAGO;AAAA;;AAAA;AAAP;AAGA;AAAA;;AAAA;AAlBH;AAAA;AAoBA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAUU;AAAgB;;AAAhB;AAAP;AACO;AAAgB;;AAAhB;AAAP;AAEc;;AAGQ;AAAf;;AAAA;AAAA;AAAA;;AAAP;AACO;AAAA;AAAe;AAAf;AAAA;;AAAP;AAGA;AAAA;;AAAA;AApBH;AAAA;AA6BiB;;AAGQ;AAAf;;AAAA;AAAA;AAAA;;AAAP;AACO;AAAA;AAAe;AAAf;AAAA;;AAAP;AAGA;AAAmC;;AAAnC;AAdH;AAAA;AAgBA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAWyB;AAAf;;AAAA;AAAA;AAAA;AAAA;;AAAP;AAGO;;AAAA;AAAe;AAAf;AAAP;AACO;;AAAA;AAAe;AAAf;AAAP;AACO;;AAAA;AAAe;AAAf;AAAP;AAQsB;;AAAf;;AAAA;AAAA;AAAA;AAAA;;AAAP;AACgB;AAAA;AAAA;AAAA;AAGT;;AAAA;;AAAA;AAAP;AAGuB;;AAAA;;AAAA;AAChB;;AAAA;AAAP;AAGA;AAAA;AAGA;AACW;;;;;;;;;;;AADX;;;AAIQ;;;AAJR;AASA;;AAAI;AAAJ;AACA;;AAAI;AAAJ;AACA;;AAAI;AAAJ;AAGA;;AACA;;AAGwB;AAAA;;AAAA;AACrB;;;AAAA;AAAA;;;AAC2B;AAAgB;AAAhB;AAA1B;;AAAA;AAAA;AA1DP;AAAA;AA4DA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AASG;AAAA;AAEc;;AAGQ;AAAf;;AAAA;AAAA;AAAA;;AAAP;AACO;AAAA;AAAe;AAAf;AAAA;;AAAP;AACsB;;AAAf;;AAAA;AAAA;AAAA;AAAA;;AAAP;AAGkB;AAAA;AAAA;AAAA;AAGX;AAAA;;AAAA;AAAP;AAGc;;AAAA;AACd;AAAA;AAGA;AACW;;;;;;;;;;AADX;;;AAIQ;;;AAJR;AA7BH;AAAA;AAoCA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAayB;AAAf;;AAAA;AAAA;AAAA;;AAAP;AACO;AAAA;AAAe;AAAf;AAAA;AAAA;;AAAP;AAIiB;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AACI;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAGH;;AAAf;AAAA;AAAA;AAAA;AAAA;;AAAX;;;AAC4B;AAAA;AAAA;AAAA;AAvBvB;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAyBuB;;;;AAiBJ;AAAA;;AAAA;AACxB;;;;AATK;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAYc;AAZd",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "algopy.arc4.ARC4Contract.approval_program",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 1 0 32 8 7776000 31536000"
+    },
+    "15": {
+      "op": "bytecblock 0x6f776e65725f \"heir\" \"interval\" \"last_hb\" \"total_vaults\" 0x62616c616e63655f 0x151f7c75"
+    },
+    "73": {
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "75": {
+      "op": "bz main___algopy_default_create@18",
+      "stack_out": []
+    },
+    "78": {
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "80": {
+      "op": "!",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "81": {
+      "error": "OnCompletion must be NoOp",
+      "op": "assert // OnCompletion must be NoOp",
+      "stack_out": []
+    },
+    "82": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "84": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "85": {
+      "op": "pushbytess 0x8d8ca3ca 0xfdc695c2 0xe9e6dfa2 0x588c7309 0x4893435d 0xb205b9c6 0xba90ab54 0x5522623b 0xa3fc7acd // method \"setup_vault(address,uint64)void\", method \"deposit_funds(pay)void\", method \"update_heir(address)void\", method \"update_heartbeat_interval(uint64)void\", method \"heartbeat()void\", method \"claim_funds(address)void\", method \"withdraw_funds(uint64)void\", method \"get_vault_info(address)(address,uint64,uint64,uint64)\", method \"get_total_vaults()uint64\"",
+      "defined_out": [
+        "Method(claim_funds(address)void)",
+        "Method(deposit_funds(pay)void)",
+        "Method(get_total_vaults()uint64)",
+        "Method(get_vault_info(address)(address,uint64,uint64,uint64))",
+        "Method(heartbeat()void)",
+        "Method(setup_vault(address,uint64)void)",
+        "Method(update_heartbeat_interval(uint64)void)",
+        "Method(update_heir(address)void)",
+        "Method(withdraw_funds(uint64)void)"
+      ],
+      "stack_out": [
+        "Method(setup_vault(address,uint64)void)",
+        "Method(deposit_funds(pay)void)",
+        "Method(update_heir(address)void)",
+        "Method(update_heartbeat_interval(uint64)void)",
+        "Method(heartbeat()void)",
+        "Method(claim_funds(address)void)",
+        "Method(withdraw_funds(uint64)void)",
+        "Method(get_vault_info(address)(address,uint64,uint64,uint64))",
+        "Method(get_total_vaults()uint64)"
+      ]
+    },
+    "132": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(claim_funds(address)void)",
+        "Method(deposit_funds(pay)void)",
+        "Method(get_total_vaults()uint64)",
+        "Method(get_vault_info(address)(address,uint64,uint64,uint64))",
+        "Method(heartbeat()void)",
+        "Method(setup_vault(address,uint64)void)",
+        "Method(update_heartbeat_interval(uint64)void)",
+        "Method(update_heir(address)void)",
+        "Method(withdraw_funds(uint64)void)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "Method(setup_vault(address,uint64)void)",
+        "Method(deposit_funds(pay)void)",
+        "Method(update_heir(address)void)",
+        "Method(update_heartbeat_interval(uint64)void)",
+        "Method(heartbeat()void)",
+        "Method(claim_funds(address)void)",
+        "Method(withdraw_funds(uint64)void)",
+        "Method(get_vault_info(address)(address,uint64,uint64,uint64))",
+        "Method(get_total_vaults()uint64)",
+        "tmp%6#0"
+      ]
+    },
+    "135": {
+      "op": "match setup_vault deposit_funds update_heir update_heartbeat_interval heartbeat claim_funds withdraw_funds get_vault_info get_total_vaults",
+      "stack_out": []
+    },
+    "155": {
+      "op": "err"
+    },
+    "156": {
+      "block": "main___algopy_default_create@18",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "158": {
+      "op": "!",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "159": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ]
+    },
+    "161": {
+      "op": "!",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%10#0"
+      ]
+    },
+    "162": {
+      "op": "&&",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "163": {
+      "error": "OnCompletion must be NoOp && can only call when creating",
+      "op": "assert // OnCompletion must be NoOp && can only call when creating",
+      "stack_out": []
+    },
+    "164": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "165": {
+      "op": "return",
+      "stack_out": []
+    },
+    "166": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.setup_vault[routing]",
+      "params": {},
+      "block": "setup_vault",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0"
+      ]
+    },
+    "169": {
+      "op": "dup",
+      "defined_out": [
+        "heir#0",
+        "heir#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heir#0 (copy)"
+      ]
+    },
+    "170": {
+      "op": "len",
+      "defined_out": [
+        "heir#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "len%0#0"
+      ]
+    },
+    "171": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "heir#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "172": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "eq%0#0"
+      ]
+    },
+    "173": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "heir#0"
+      ]
+    },
+    "174": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "heir#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0"
+      ]
+    },
+    "177": {
+      "op": "dup",
+      "defined_out": [
+        "heir#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "178": {
+      "op": "len",
+      "defined_out": [
+        "heir#0",
+        "len%1#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0",
+        "len%1#0"
+      ]
+    },
+    "179": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "heir#0",
+        "len%1#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0",
+        "len%1#0",
+        "8"
+      ]
+    },
+    "180": {
+      "op": "==",
+      "defined_out": [
+        "eq%1#0",
+        "heir#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0",
+        "eq%1#0"
+      ]
+    },
+    "181": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "heir#0",
+        "tmp%2#0"
+      ]
+    },
+    "182": {
+      "op": "btoi",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "183": {
+      "op": "dup",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)",
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)"
+      ]
+    },
+    "184": {
+      "op": "intc 4 // 7776000",
+      "defined_out": [
+        "7776000",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)",
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)",
+        "7776000"
+      ]
+    },
+    "186": {
+      "op": ">=",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "tmp%0#1"
+      ]
+    },
+    "187": {
+      "error": "Heartbeat interval too short (min 3 months)",
+      "op": "assert // Heartbeat interval too short (min 3 months)",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "188": {
+      "op": "dup",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)"
+      ]
+    },
+    "189": {
+      "op": "intc 5 // 31536000",
+      "defined_out": [
+        "31536000",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)",
+        "heir#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "heartbeat_interval#0 (copy)",
+        "31536000"
+      ]
+    },
+    "191": {
+      "op": "<=",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "tmp%1#1"
+      ]
+    },
+    "192": {
+      "error": "Heartbeat interval too long (max 1 year)",
+      "op": "assert // Heartbeat interval too long (max 1 year)",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "193": {
+      "op": "txn Sender",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "195": {
+      "op": "dup",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "196": {
+      "op": "dig 3",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "heir#0 (copy)"
+      ]
+    },
+    "198": {
+      "op": "!=",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "tmp%3#1",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "tmp%3#1"
+      ]
+    },
+    "199": {
+      "error": "Vault owner cannot be their own heir",
+      "op": "assert // Vault owner cannot be their own heir",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "200": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "201": {
+      "op": "dig 1",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "203": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "204": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)",
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "205": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "maybe_exists%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "206": {
+      "op": "bury 1",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "208": {
+      "op": "!",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "tmp%4#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "209": {
+      "error": "Vault already exists for this user",
+      "op": "assert // Vault already exists for this user",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "210": {
+      "op": "dig 1",
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "212": {
+      "op": "bytec_1 // \"heir\"",
+      "defined_out": [
+        "\"heir\"",
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "\"heir\""
+      ]
+    },
+    "213": {
+      "op": "uncover 5",
+      "stack_out": [
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "\"heir\"",
+        "heir#0"
+      ]
+    },
+    "215": {
+      "op": "app_local_put",
+      "stack_out": [
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "216": {
+      "op": "dig 1",
+      "stack_out": [
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "218": {
+      "op": "bytec_2 // \"interval\"",
+      "defined_out": [
+        "\"interval\"",
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "\"interval\""
+      ]
+    },
+    "219": {
+      "op": "uncover 4",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "\"interval\"",
+        "heartbeat_interval#0"
+      ]
+    },
+    "221": {
+      "op": "app_local_put",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "222": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%5#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "tmp%5#0"
+      ]
+    },
+    "224": {
+      "op": "dig 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "tmp%5#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "226": {
+      "op": "bytec_3 // \"last_hb\"",
+      "defined_out": [
+        "\"last_hb\"",
+        "box_prefixed_key%0#0",
+        "tmp%5#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "tmp%5#0",
+        "vault_owner#0 (copy)",
+        "\"last_hb\""
+      ]
+    },
+    "227": {
+      "op": "uncover 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "\"last_hb\"",
+        "tmp%5#0"
+      ]
+    },
+    "229": {
+      "op": "app_local_put",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "230": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "box_prefixed_key%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "1"
+      ]
+    },
+    "231": {
+      "op": "itob",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "encoded_value%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "encoded_value%0#0"
+      ]
+    },
+    "232": {
+      "op": "box_put",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "233": {
+      "op": "bytec 5 // 0x62616c616e63655f",
+      "defined_out": [
+        "0x62616c616e63655f",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "0x62616c616e63655f"
+      ]
+    },
+    "235": {
+      "op": "swap",
+      "stack_out": [
+        "0x62616c616e63655f",
+        "vault_owner#0"
+      ]
+    },
+    "236": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%2#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%2#0"
+      ]
+    },
+    "237": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "box_prefixed_key%2#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%2#0",
+        "0"
+      ]
+    },
+    "238": {
+      "op": "itob",
+      "defined_out": [
+        "box_prefixed_key%2#0",
+        "encoded_value%1#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%2#0",
+        "encoded_value%1#0"
+      ]
+    },
+    "239": {
+      "op": "box_put",
+      "stack_out": []
+    },
+    "240": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "241": {
+      "op": "bytec 4 // \"total_vaults\"",
+      "defined_out": [
+        "\"total_vaults\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_vaults\""
+      ]
+    },
+    "243": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "current_total#0",
+        "exists#0"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "exists#0"
+      ]
+    },
+    "244": {
+      "op": "bz setup_vault_else_body@3",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "247": {
+      "op": "dup",
+      "stack_out": [
+        "current_total#0",
+        "current_total#0"
+      ]
+    },
+    "248": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "current_total#0",
+        "current_total#0",
+        "1"
+      ]
+    },
+    "249": {
+      "op": "+",
+      "defined_out": [
+        "current_total#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "tmp%6#0"
+      ]
+    },
+    "250": {
+      "op": "bytec 4 // \"total_vaults\"",
+      "stack_out": [
+        "current_total#0",
+        "tmp%6#0",
+        "\"total_vaults\""
+      ]
+    },
+    "252": {
+      "op": "swap",
+      "stack_out": [
+        "current_total#0",
+        "\"total_vaults\"",
+        "tmp%6#0"
+      ]
+    },
+    "253": {
+      "op": "app_global_put",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "254": {
+      "block": "setup_vault_after_if_else@4",
+      "stack_in": [
+        "current_total#0"
+      ],
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "1"
+      ]
+    },
+    "255": {
+      "op": "return",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "256": {
+      "block": "setup_vault_else_body@3",
+      "stack_in": [
+        "current_total#0"
+      ],
+      "op": "bytec 4 // \"total_vaults\"",
+      "defined_out": [
+        "\"total_vaults\""
+      ],
+      "stack_out": [
+        "current_total#0",
+        "\"total_vaults\""
+      ]
+    },
+    "258": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "\"total_vaults\"",
+        "1"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "\"total_vaults\"",
+        "1"
+      ]
+    },
+    "259": {
+      "op": "app_global_put",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "260": {
+      "op": "b setup_vault_after_if_else@4"
+    },
+    "263": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.deposit_funds[routing]",
+      "params": {},
+      "block": "deposit_funds",
+      "stack_in": [],
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "265": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "1"
+      ]
+    },
+    "266": {
+      "op": "-",
+      "defined_out": [
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0"
+      ]
+    },
+    "267": {
+      "op": "dup",
+      "defined_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ],
+      "stack_out": [
+        "payment#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "268": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "270": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "pay",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
+    },
+    "271": {
+      "op": "==",
+      "defined_out": [
+        "gtxn_type_matches%0#0",
+        "payment#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "272": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "payment#0"
+      ]
+    },
+    "273": {
+      "op": "txn Sender",
+      "defined_out": [
+        "payment#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0"
+      ]
+    },
+    "275": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "payment#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "276": {
+      "op": "dig 1",
+      "defined_out": [
+        "0x6f776e65725f",
+        "payment#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "278": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "payment#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "279": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0",
+        "payment#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "280": {
+      "op": "bury 1",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "282": {
+      "error": "Vault does not exist. Call setup_vault first",
+      "op": "assert // Vault does not exist. Call setup_vault first",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0"
+      ]
+    },
+    "283": {
+      "op": "dig 1",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "285": {
+      "op": "gtxns Sender",
+      "defined_out": [
+        "payment#0",
+        "tmp%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%1#0"
+      ]
+    },
+    "287": {
+      "op": "dig 1",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%1#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "289": {
+      "op": "==",
+      "defined_out": [
+        "payment#0",
+        "tmp%2#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%2#0"
+      ]
+    },
+    "290": {
+      "error": "Payment must be from vault owner",
+      "op": "assert // Payment must be from vault owner",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0"
+      ]
+    },
+    "291": {
+      "op": "dig 1",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "293": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "payment#0",
+        "tmp%3#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%3#0"
+      ]
+    },
+    "295": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "payment#0",
+        "tmp%3#0",
+        "tmp%4#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%3#0",
+        "tmp%4#0"
+      ]
+    },
+    "297": {
+      "op": "==",
+      "defined_out": [
+        "payment#0",
+        "tmp%5#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0",
+        "tmp%5#0"
+      ]
+    },
+    "298": {
+      "error": "Payment must be to contract address",
+      "op": "assert // Payment must be to contract address",
+      "stack_out": [
+        "payment#0",
+        "vault_owner#0"
+      ]
+    },
+    "299": {
+      "op": "swap",
+      "stack_out": [
+        "vault_owner#0",
+        "payment#0"
+      ]
+    },
+    "300": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "tmp%6#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "tmp%6#0"
+      ]
+    },
+    "302": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%6#0",
+        "tmp%6#0 (copy)",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)"
+      ]
+    },
+    "303": {
+      "error": "Payment amount must be greater than zero",
+      "op": "assert // Payment amount must be greater than zero",
+      "stack_out": [
+        "vault_owner#0",
+        "tmp%6#0"
+      ]
+    },
+    "304": {
+      "op": "bytec 5 // 0x62616c616e63655f",
+      "defined_out": [
+        "0x62616c616e63655f",
+        "tmp%6#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "tmp%6#0",
+        "0x62616c616e63655f"
+      ]
+    },
+    "306": {
+      "op": "uncover 2",
+      "stack_out": [
+        "tmp%6#0",
+        "0x62616c616e63655f",
+        "vault_owner#0"
+      ]
+    },
+    "308": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "309": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "310": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "box_prefixed_key%1#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "311": {
+      "error": "check self.vault_balances entry exists",
+      "op": "assert // check self.vault_balances entry exists",
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "312": {
+      "op": "btoi",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0"
+      ]
+    },
+    "313": {
+      "op": "uncover 2",
+      "stack_out": [
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "tmp%6#0"
+      ]
+    },
+    "315": {
+      "op": "+",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%1#0",
+        "tmp%9#0"
+      ]
+    },
+    "316": {
+      "op": "itob",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "encoded_value%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%1#0",
+        "encoded_value%0#0"
+      ]
+    },
+    "317": {
+      "op": "box_put",
+      "stack_out": []
+    },
+    "318": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "319": {
+      "op": "return",
+      "stack_out": []
+    },
+    "320": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.update_heir[routing]",
+      "params": {},
+      "block": "update_heir",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "new_heir#0"
+      ],
+      "stack_out": [
+        "new_heir#0"
+      ]
+    },
+    "323": {
+      "op": "dup",
+      "defined_out": [
+        "new_heir#0",
+        "new_heir#0 (copy)"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "new_heir#0 (copy)"
+      ]
+    },
+    "324": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "new_heir#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "len%0#0"
+      ]
+    },
+    "325": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "new_heir#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "326": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "new_heir#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "eq%0#0"
+      ]
+    },
+    "327": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "new_heir#0"
+      ]
+    },
+    "328": {
+      "op": "txn Sender",
+      "defined_out": [
+        "new_heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0"
+      ]
+    },
+    "330": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "new_heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "331": {
+      "op": "dig 1",
+      "defined_out": [
+        "0x6f776e65725f",
+        "new_heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "333": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "new_heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "334": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0",
+        "new_heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "335": {
+      "op": "bury 1",
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "337": {
+      "error": "Vault does not exist",
+      "op": "assert // Vault does not exist",
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0"
+      ]
+    },
+    "338": {
+      "op": "dup",
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "339": {
+      "op": "dig 2",
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "new_heir#0 (copy)"
+      ]
+    },
+    "341": {
+      "op": "!=",
+      "defined_out": [
+        "new_heir#0",
+        "tmp%1#1",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "tmp%1#1"
+      ]
+    },
+    "342": {
+      "error": "Vault owner cannot be their own heir",
+      "op": "assert // Vault owner cannot be their own heir",
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0"
+      ]
+    },
+    "343": {
+      "op": "bytec_1 // \"heir\"",
+      "defined_out": [
+        "\"heir\"",
+        "new_heir#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_heir#0",
+        "vault_owner#0",
+        "\"heir\""
+      ]
+    },
+    "344": {
+      "op": "uncover 2",
+      "stack_out": [
+        "vault_owner#0",
+        "\"heir\"",
+        "new_heir#0"
+      ]
+    },
+    "346": {
+      "op": "app_local_put",
+      "stack_out": []
+    },
+    "347": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "348": {
+      "op": "return",
+      "stack_out": []
+    },
+    "349": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.update_heartbeat_interval[routing]",
+      "params": {},
+      "block": "update_heartbeat_interval",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "352": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "353": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "354": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "355": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "356": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "357": {
+      "op": "btoi",
+      "defined_out": [
+        "new_interval#0"
+      ],
+      "stack_out": [
+        "new_interval#0"
+      ]
+    },
+    "358": {
+      "op": "dup",
+      "defined_out": [
+        "new_interval#0",
+        "new_interval#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "new_interval#0 (copy)"
+      ]
+    },
+    "359": {
+      "op": "intc 4 // 7776000",
+      "defined_out": [
+        "7776000",
+        "new_interval#0",
+        "new_interval#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "new_interval#0 (copy)",
+        "7776000"
+      ]
+    },
+    "361": {
+      "op": ">=",
+      "defined_out": [
+        "new_interval#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "tmp%0#1"
+      ]
+    },
+    "362": {
+      "error": "Heartbeat interval too short (min 3 months)",
+      "op": "assert // Heartbeat interval too short (min 3 months)",
+      "stack_out": [
+        "new_interval#0"
+      ]
+    },
+    "363": {
+      "op": "dup",
+      "stack_out": [
+        "new_interval#0",
+        "new_interval#0 (copy)"
+      ]
+    },
+    "364": {
+      "op": "intc 5 // 31536000",
+      "defined_out": [
+        "31536000",
+        "new_interval#0",
+        "new_interval#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "new_interval#0 (copy)",
+        "31536000"
+      ]
+    },
+    "366": {
+      "op": "<=",
+      "defined_out": [
+        "new_interval#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "tmp%1#1"
+      ]
+    },
+    "367": {
+      "error": "Heartbeat interval too long (max 1 year)",
+      "op": "assert // Heartbeat interval too long (max 1 year)",
+      "stack_out": [
+        "new_interval#0"
+      ]
+    },
+    "368": {
+      "op": "txn Sender",
+      "defined_out": [
+        "new_interval#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "370": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "new_interval#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "371": {
+      "op": "dig 1",
+      "defined_out": [
+        "0x6f776e65725f",
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "373": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "new_interval#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "374": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0",
+        "new_interval#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "375": {
+      "op": "bury 1",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "377": {
+      "error": "Vault does not exist",
+      "op": "assert // Vault does not exist",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "378": {
+      "op": "dup",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "379": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "380": {
+      "op": "bytec_2 // \"interval\"",
+      "defined_out": [
+        "\"interval\"",
+        "0",
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"interval\""
+      ]
+    },
+    "381": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "_%1#0",
+        "maybe_exists%1#0",
+        "new_interval#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "_%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "382": {
+      "op": "bury 1",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "384": {
+      "error": "Vault configuration not found",
+      "op": "assert // Vault configuration not found",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "385": {
+      "op": "bytec_2 // \"interval\"",
+      "stack_out": [
+        "new_interval#0",
+        "vault_owner#0",
+        "\"interval\""
+      ]
+    },
+    "386": {
+      "op": "uncover 2",
+      "stack_out": [
+        "vault_owner#0",
+        "\"interval\"",
+        "new_interval#0"
+      ]
+    },
+    "388": {
+      "op": "app_local_put",
+      "stack_out": []
+    },
+    "389": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "390": {
+      "op": "return",
+      "stack_out": []
+    },
+    "391": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.heartbeat[routing]",
+      "params": {},
+      "block": "heartbeat",
+      "stack_in": [],
+      "op": "txn Sender",
+      "defined_out": [
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "393": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "394": {
+      "op": "dig 1",
+      "defined_out": [
+        "0x6f776e65725f",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "396": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "397": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "398": {
+      "op": "bury 1",
+      "stack_out": [
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "400": {
+      "error": "Vault does not exist",
+      "op": "assert // Vault does not exist",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "401": {
+      "op": "dup",
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "402": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "403": {
+      "op": "bytec_3 // \"last_hb\"",
+      "defined_out": [
+        "\"last_hb\"",
+        "0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"last_hb\""
+      ]
+    },
+    "404": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "_%1#0",
+        "maybe_exists%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "_%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "405": {
+      "op": "bury 1",
+      "stack_out": [
+        "vault_owner#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "407": {
+      "error": "Vault configuration not found",
+      "op": "assert // Vault configuration not found",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "408": {
+      "op": "bytec_3 // \"last_hb\""
+    },
+    "409": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "\"last_hb\"",
+        "tmp%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "\"last_hb\"",
+        "tmp%1#0"
+      ]
+    },
+    "411": {
+      "op": "app_local_put",
+      "stack_out": []
+    },
+    "412": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "413": {
+      "op": "return",
+      "stack_out": []
+    },
+    "414": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.claim_funds[routing]",
+      "params": {},
+      "block": "claim_funds",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "417": {
+      "op": "dup",
+      "defined_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "418": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "len%0#0"
+      ]
+    },
+    "419": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "420": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "eq%0#0"
+      ]
+    },
+    "421": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "422": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "423": {
+      "op": "dig 1",
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "425": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "426": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "427": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "428": {
+      "op": "bury 1",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "430": {
+      "error": "Vault does not exist for this user",
+      "op": "assert // Vault does not exist for this user",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "431": {
+      "op": "dig 1",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "433": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "434": {
+      "op": "bytec_1 // \"heir\"",
+      "defined_out": [
+        "\"heir\"",
+        "0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"heir\""
+      ]
+    },
+    "435": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "maybe_exists%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "436": {
+      "error": "Vault configuration not found",
+      "op": "assert // Vault configuration not found",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0"
+      ]
+    },
+    "437": {
+      "op": "dig 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "439": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "440": {
+      "op": "bytec_3 // \"last_hb\"",
+      "defined_out": [
+        "\"last_hb\"",
+        "0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"last_hb\""
+      ]
+    },
+    "441": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%2#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "442": {
+      "error": "Heartbeat data missing",
+      "op": "assert // Heartbeat data missing",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ]
+    },
+    "443": {
+      "op": "dig 3",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "445": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "446": {
+      "op": "bytec_2 // \"interval\"",
+      "defined_out": [
+        "\"interval\"",
+        "0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"interval\""
+      ]
+    },
+    "447": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%3#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "448": {
+      "error": "Interval data missing",
+      "op": "assert // Interval data missing",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "449": {
+      "op": "bytec 5 // 0x62616c616e63655f",
+      "defined_out": [
+        "0x62616c616e63655f",
+        "box_prefixed_key%0#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "0x62616c616e63655f"
+      ]
+    },
+    "451": {
+      "op": "dig 5",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "0x62616c616e63655f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "453": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "454": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "455": {
+      "op": "box_len",
+      "defined_out": [
+        "_%4#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%7#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "_%4#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "456": {
+      "op": "bury 1",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "458": {
+      "error": "Vault balance not found",
+      "op": "assert // Vault balance not found",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "459": {
+      "op": "dup",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "460": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "461": {
+      "op": "pop",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "462": {
+      "op": "btoi",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "463": {
+      "op": "txn Sender",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "tmp%0#1",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%0#1"
+      ]
+    },
+    "465": {
+      "op": "dig 5",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "heir#0 (copy)",
+        "last_heartbeat#0",
+        "tmp%0#1",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%0#1",
+        "heir#0 (copy)"
+      ]
+    },
+    "467": {
+      "op": "==",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "tmp%1#1",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%1#1"
+      ]
+    },
+    "468": {
+      "error": "Only the designated heir can claim funds",
+      "op": "assert // Only the designated heir can claim funds",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "469": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "tmp%2#0",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%2#0"
+      ]
+    },
+    "471": {
+      "op": "uncover 4",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%2#0",
+        "last_heartbeat#0"
+      ]
+    },
+    "473": {
+      "op": "-",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "time_since_heartbeat#0",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "time_since_heartbeat#0"
+      ]
+    },
+    "474": {
+      "op": "uncover 3",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "time_since_heartbeat#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "476": {
+      "op": ">=",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heir#0",
+        "tmp%4#0",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "tmp%4#0"
+      ]
+    },
+    "477": {
+      "error": "Inactivity period not yet reached",
+      "op": "assert // Inactivity period not yet reached",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "478": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heir#0",
+        "vault_balance#0",
+        "vault_balance#0 (copy)",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "vault_balance#0 (copy)"
+      ]
+    },
+    "479": {
+      "error": "No funds to transfer",
+      "op": "assert // No funds to transfer",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "480": {
+      "op": "itxn_begin"
+    },
+    "481": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "heir#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "vault_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "483": {
+      "op": "swap",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "vault_balance#0"
+      ]
+    },
+    "484": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "heir#0",
+        "box_prefixed_key%1#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "486": {
+      "op": "uncover 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "heir#0"
+      ]
+    },
+    "488": {
+      "op": "itxn_field Receiver",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "490": {
+      "op": "itxn_field Sender",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "492": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "pay",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "pay"
+      ]
+    },
+    "493": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "495": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "0"
+      ]
+    },
+    "496": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "498": {
+      "op": "itxn_submit"
+    },
+    "499": {
+      "op": "dig 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "501": {
+      "op": "bytec_1 // \"heir\"",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0 (copy)",
+        "\"heir\""
+      ]
+    },
+    "502": {
+      "op": "app_local_del",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "503": {
+      "op": "dig 2",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "505": {
+      "op": "bytec_3 // \"last_hb\"",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0 (copy)",
+        "\"last_hb\""
+      ]
+    },
+    "506": {
+      "op": "app_local_del",
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "507": {
+      "op": "uncover 2",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0"
+      ]
+    },
+    "509": {
+      "op": "bytec_2 // \"interval\"",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0",
+        "\"interval\""
+      ]
+    },
+    "510": {
+      "op": "app_local_del",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "511": {
+      "op": "box_del",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "{box_del}"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "{box_del}"
+      ]
+    },
+    "512": {
+      "op": "pop",
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "513": {
+      "op": "box_del",
+      "stack_out": [
+        "{box_del}"
+      ]
+    },
+    "514": {
+      "op": "pop",
+      "stack_out": []
+    },
+    "515": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "516": {
+      "op": "bytec 4 // \"total_vaults\"",
+      "defined_out": [
+        "\"total_vaults\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_vaults\""
+      ]
+    },
+    "518": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "current_total#0",
+        "exists#0"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "exists#0"
+      ]
+    },
+    "519": {
+      "op": "bz claim_funds_after_if_else@5",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "522": {
+      "op": "dup",
+      "stack_out": [
+        "current_total#0",
+        "current_total#0"
+      ]
+    },
+    "523": {
+      "op": "bz claim_funds_after_if_else@5",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "526": {
+      "op": "dup",
+      "stack_out": [
+        "current_total#0",
+        "current_total#0"
+      ]
+    },
+    "527": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "current_total#0"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "current_total#0",
+        "1"
+      ]
+    },
+    "528": {
+      "op": "-",
+      "defined_out": [
+        "current_total#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "tmp%7#0"
+      ]
+    },
+    "529": {
+      "op": "bytec 4 // \"total_vaults\"",
+      "stack_out": [
+        "current_total#0",
+        "tmp%7#0",
+        "\"total_vaults\""
+      ]
+    },
+    "531": {
+      "op": "swap",
+      "stack_out": [
+        "current_total#0",
+        "\"total_vaults\"",
+        "tmp%7#0"
+      ]
+    },
+    "532": {
+      "op": "app_global_put",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "533": {
+      "block": "claim_funds_after_if_else@5",
+      "stack_in": [
+        "current_total#0"
+      ],
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "current_total#0",
+        "1"
+      ]
+    },
+    "534": {
+      "op": "return",
+      "stack_out": [
+        "current_total#0"
+      ]
+    },
+    "535": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.withdraw_funds[routing]",
+      "params": {},
+      "block": "withdraw_funds",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "538": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "539": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "540": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "541": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "542": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "543": {
+      "op": "btoi",
+      "defined_out": [
+        "amount#0"
+      ],
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "544": {
+      "op": "dup",
+      "defined_out": [
+        "amount#0",
+        "amount#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "amount#0 (copy)"
+      ]
+    },
+    "545": {
+      "error": "Amount must be greater than zero",
+      "op": "assert // Amount must be greater than zero",
+      "stack_out": [
+        "amount#0"
+      ]
+    },
+    "546": {
+      "op": "txn Sender",
+      "defined_out": [
+        "amount#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0"
+      ]
+    },
+    "548": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "amount#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "549": {
+      "op": "dig 1",
+      "defined_out": [
+        "0x6f776e65725f",
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "551": {
+      "op": "concat",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "552": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "amount#0",
+        "maybe_exists%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "553": {
+      "op": "bury 1",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "555": {
+      "error": "Vault does not exist",
+      "op": "assert // Vault does not exist",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0"
+      ]
+    },
+    "556": {
+      "op": "dup",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "557": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "558": {
+      "op": "bytec_1 // \"heir\"",
+      "defined_out": [
+        "\"heir\"",
+        "0",
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"heir\""
+      ]
+    },
+    "559": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "_%1#0",
+        "amount#0",
+        "maybe_exists%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "_%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "560": {
+      "op": "bury 1",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "562": {
+      "error": "Vault configuration not found",
+      "op": "assert // Vault configuration not found",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0"
+      ]
+    },
+    "563": {
+      "op": "bytec 5 // 0x62616c616e63655f",
+      "defined_out": [
+        "0x62616c616e63655f",
+        "amount#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "0x62616c616e63655f"
+      ]
+    },
+    "565": {
+      "op": "dig 1",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "0x62616c616e63655f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "567": {
+      "op": "concat",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "568": {
+      "op": "dup",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "569": {
+      "op": "box_len",
+      "defined_out": [
+        "_%2#0",
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "maybe_exists%2#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "_%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "570": {
+      "op": "bury 1",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "572": {
+      "error": "Vault balance not found",
+      "op": "assert // Vault balance not found",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "573": {
+      "op": "dup",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "574": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "575": {
+      "op": "pop",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "576": {
+      "op": "btoi",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0"
+      ]
+    },
+    "577": {
+      "op": "dup",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "current_balance#0 (copy)",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "current_balance#0 (copy)"
+      ]
+    },
+    "578": {
+      "op": "dig 4",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "current_balance#0 (copy)",
+        "amount#0 (copy)"
+      ]
+    },
+    "580": {
+      "op": ">=",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "tmp%2#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "tmp%2#0"
+      ]
+    },
+    "581": {
+      "error": "Insufficient balance in vault",
+      "op": "assert // Insufficient balance in vault",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0"
+      ]
+    },
+    "582": {
+      "op": "dig 3",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "current_balance#0",
+        "amount#0 (copy)"
+      ]
+    },
+    "584": {
+      "op": "-",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "new_balance#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "new_balance#0"
+      ]
+    },
+    "585": {
+      "op": "itob",
+      "defined_out": [
+        "amount#0",
+        "box_prefixed_key%1#0",
+        "encoded_value%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "box_prefixed_key%1#0",
+        "encoded_value%0#0"
+      ]
+    },
+    "586": {
+      "op": "box_put",
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0"
+      ]
+    },
+    "587": {
+      "op": "itxn_begin"
+    },
+    "588": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "amount#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "amount#0",
+        "vault_owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "590": {
+      "op": "uncover 2",
+      "stack_out": [
+        "vault_owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "amount#0"
+      ]
+    },
+    "592": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "vault_owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "594": {
+      "op": "itxn_field Sender"
+    },
+    "596": {
+      "op": "itxn_field Receiver",
+      "stack_out": []
+    },
+    "598": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "pay"
+      ],
+      "stack_out": [
+        "pay"
+      ]
+    },
+    "599": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "601": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "602": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "604": {
+      "op": "itxn_submit"
+    },
+    "605": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "606": {
+      "op": "return",
+      "stack_out": []
+    },
+    "607": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.get_vault_info[routing]",
+      "params": {},
+      "block": "get_vault_info",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "610": {
+      "op": "dup",
+      "defined_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "611": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "len%0#0"
+      ]
+    },
+    "612": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "613": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "eq%0#0"
+      ]
+    },
+    "614": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "615": {
+      "op": "bytec_0 // 0x6f776e65725f",
+      "defined_out": [
+        "0x6f776e65725f",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f"
+      ]
+    },
+    "616": {
+      "op": "dig 1",
+      "stack_out": [
+        "vault_owner#0",
+        "0x6f776e65725f",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "618": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "619": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "620": {
+      "op": "bury 1",
+      "stack_out": [
+        "vault_owner#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "622": {
+      "error": "Vault does not exist for this user",
+      "op": "assert // Vault does not exist for this user",
+      "stack_out": [
+        "vault_owner#0"
+      ]
+    },
+    "623": {
+      "op": "dup",
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "624": {
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "625": {
+      "op": "bytec_1 // \"heir\"",
+      "defined_out": [
+        "\"heir\"",
+        "0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"heir\""
+      ]
+    },
+    "626": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "heir#0",
+        "maybe_exists%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "vault_owner#0",
+        "heir#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "627": {
+      "op": "swap",
+      "stack_out": [
+        "vault_owner#0",
+        "maybe_exists%1#0",
+        "heir#0"
+      ]
+    },
+    "628": {
+      "op": "cover 2",
+      "defined_out": [
+        "heir#0",
+        "maybe_exists%1#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "630": {
+      "error": "Vault configuration not found",
+      "op": "assert // Vault configuration not found",
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0"
+      ]
+    },
+    "631": {
+      "op": "dup",
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "632": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "633": {
+      "op": "bytec_3 // \"last_hb\"",
+      "defined_out": [
+        "\"last_hb\"",
+        "0",
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"last_hb\""
+      ]
+    },
+    "634": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%3#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "last_heartbeat#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "635": {
+      "op": "swap",
+      "stack_out": [
+        "heir#0",
+        "vault_owner#0",
+        "maybe_exists%3#0",
+        "last_heartbeat#0"
+      ]
+    },
+    "636": {
+      "op": "cover 2",
+      "defined_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%3#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "638": {
+      "error": "check self.last_heartbeat exists for account",
+      "op": "assert // check self.last_heartbeat exists for account",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ]
+    },
+    "639": {
+      "op": "dup",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ]
+    },
+    "640": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0"
+      ]
+    },
+    "641": {
+      "op": "bytec_2 // \"interval\"",
+      "defined_out": [
+        "\"interval\"",
+        "0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "vault_owner#0 (copy)",
+        "0",
+        "\"interval\""
+      ]
+    },
+    "642": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%4#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "heartbeat_interval#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "643": {
+      "op": "swap",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0",
+        "maybe_exists%4#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "644": {
+      "op": "cover 2",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%4#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "646": {
+      "error": "check self.heartbeat_interval exists for account",
+      "op": "assert // check self.heartbeat_interval exists for account",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "vault_owner#0"
+      ]
+    },
+    "647": {
+      "op": "bytec 5 // 0x62616c616e63655f",
+      "defined_out": [
+        "0x62616c616e63655f",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_owner#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "vault_owner#0",
+        "0x62616c616e63655f"
+      ]
+    },
+    "649": {
+      "op": "swap",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "0x62616c616e63655f",
+        "vault_owner#0"
+      ]
+    },
+    "650": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "651": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "652": {
+      "op": "box_len",
+      "defined_out": [
+        "_%2#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "maybe_exists%5#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "_%2#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "653": {
+      "op": "bury 1",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "655": {
+      "op": "bz get_vault_info_else_body@3",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "658": {
+      "op": "dup",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "659": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "660": {
+      "error": "check self.vault_balances entry exists",
+      "op": "assert // check self.vault_balances entry exists",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "661": {
+      "op": "btoi",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_balance#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "662": {
+      "block": "get_vault_info_after_if_else@4",
+      "stack_in": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ],
+      "op": "dig 3",
+      "defined_out": [
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "last_heartbeat#0"
+      ]
+    },
+    "664": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "665": {
+      "op": "dig 5",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%val_as_bytes%0#0",
+        "heir#0"
+      ]
+    },
+    "667": {
+      "op": "swap",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "heir#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "668": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "669": {
+      "op": "dig 3",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%head%1#0",
+        "heartbeat_interval#0"
+      ]
+    },
+    "671": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%1#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "672": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "673": {
+      "op": "swap",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "vault_balance#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%head%2#0",
+        "vault_balance#0"
+      ]
+    },
+    "674": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%2#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "675": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%3#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%head%3#0"
+      ]
+    },
+    "676": {
+      "op": "bytec 6 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%head%3#0",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "aggregate%head%3#0",
+        "0x151f7c75"
+      ]
+    },
+    "678": {
+      "op": "swap",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "0x151f7c75",
+        "aggregate%head%3#0"
+      ]
+    },
+    "679": {
+      "op": "concat",
+      "defined_out": [
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "tmp%7#0"
+      ]
+    },
+    "680": {
+      "op": "log",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "681": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "heartbeat_interval#0",
+        "heir#0",
+        "last_heartbeat#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "1"
+      ]
+    },
+    "682": {
+      "op": "return",
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "683": {
+      "block": "get_vault_info_else_body@3",
+      "stack_in": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0"
+      ],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "vault_balance#0"
+      ],
+      "stack_out": [
+        "heir#0",
+        "last_heartbeat#0",
+        "heartbeat_interval#0",
+        "box_prefixed_key%1#0",
+        "vault_balance#0"
+      ]
+    },
+    "684": {
+      "op": "b get_vault_info_after_if_else@4"
+    },
+    "687": {
+      "subroutine": "smart_contracts.trust_vault.contract.TrustVault.get_total_vaults[routing]",
+      "params": {},
+      "block": "get_total_vaults",
+      "stack_in": [],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "688": {
+      "op": "bytec 4 // \"total_vaults\"",
+      "defined_out": [
+        "\"total_vaults\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_vaults\""
+      ]
+    },
+    "690": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "exists#0",
+        "total#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "exists#0"
+      ]
+    },
+    "691": {
+      "op": "bz get_total_vaults_else_body@3",
+      "stack_out": [
+        "total#0"
+      ]
+    },
+    "694": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "total#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "tmp%0#0"
+      ]
+    },
+    "695": {
+      "block": "get_total_vaults_after_inlined_smart_contracts.trust_vault.contract.TrustVault.get_total_vaults@4",
+      "stack_in": [
+        "total#0",
+        "tmp%0#0"
+      ],
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "696": {
+      "op": "bytec 6 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "698": {
+      "op": "swap",
+      "stack_out": [
+        "total#0",
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "699": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "tmp%2#0"
+      ]
+    },
+    "700": {
+      "op": "log",
+      "stack_out": [
+        "total#0"
+      ]
+    },
+    "701": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "total#0",
+        "1"
+      ]
+    },
+    "702": {
+      "op": "return",
+      "stack_out": [
+        "total#0"
+      ]
+    },
+    "703": {
+      "block": "get_total_vaults_else_body@3",
+      "stack_in": [
+        "total#0"
+      ],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "total#0",
+        "tmp%0#0"
+      ]
+    },
+    "704": {
+      "op": "b get_total_vaults_after_inlined_smart_contracts.trust_vault.contract.TrustVault.get_total_vaults@4"
+    }
+  }
+}
