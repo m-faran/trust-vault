@@ -40,6 +40,33 @@ class TrustVault(ARC4Contract):
         # This allows us to check if a vault exists even if the account hasn't opted in yet
         self.vault_owners = BoxMap(Account, UInt64, key_prefix=b"owner_")
 
+    @abimethod(allow_actions=["OptIn"])
+    def opt_in(self) -> None:
+        """
+        --- THIS IS THE OPT-IN METHOD ---
+
+        Allows a user to opt-in to this contract.
+        This creates their local state and initializes it.
+        
+        A user's wallet must send an ApplicationOptInTransaction
+        to call this specific method.
+        """
+        # Txn.sender is the account that is opting in
+        sender = Txn.sender
+        
+        # Initialize their local state.
+        # We must set an initial value for all LocalState variables.
+        
+        # We set the heir to the sender's own address as a
+        # safe default. They must call another method to set the real heir.
+        self.heir[sender] = sender
+        
+        # Set the initial heartbeat to the current time
+        self.last_heartbeat[sender] = Global.latest_timestamp
+
+        # Set the initial heartbeat interval
+        self.heartbeat_interval[sender] = Global.latest_timestamp
+
     @abimethod()
     def setup_vault(
         self,
